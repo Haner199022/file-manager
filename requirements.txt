@@ -1,0 +1,3 @@
+# Runtime dependencies: none beyond Python stdlib + tkinter.
+# PyInstaller is needed only for packaging; install via:
+#   pip install pyinstaller

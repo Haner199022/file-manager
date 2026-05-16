@@ -1,0 +1,68 @@
+{
+  "checklist": [
+    {
+      "label": "Artwork",
+      "path": "01_TECH PACK/ARTWORK",
+      "recursive": true
+    },
+    {
+      "label": "Tech Drawing",
+      "path": "01_TECH PACK/TECHNICAL DRAWING",
+      "recursive": true
+    },
+    {
+      "label": "Visual Ref",
+      "path": "01_TECH PACK/VISUAL REFERENCE",
+      "recursive": true
+    },
+    {
+      "label": "3D Asset",
+      "path": "02_3D ASSET",
+      "recursive": false
+    },
+    {
+      "label": "Tex",
+      "path": "02_3D ASSET/TEX",
+      "recursive": true
+    },
+    {
+      "label": "Render Main",
+      "path": "03_RENDER/MAIN",
+      "recursive": false
+    },
+    {
+      "label": "PSD",
+      "path": "03_RENDER/MAIN/PSD",
+      "recursive": true
+    },
+    {
+      "label": "Multi-Angle",
+      "path": "03_RENDER/MULTI-ANGLE",
+      "recursive": true
+    }
+  ],
+  "last_xlsx": "/Volumes/Fakeart/文件传输/FILE-M/Sol de Janeiro_ Digital Twin Tracker.xlsx",
+  "last_archive_root": "/Volumes/Fakeart/文件传输/SDJ_ARCHIVE",
+  "excluded_columns": [],
+  "last_naming_template": "{product}",
+  "selected_columns": [
+    "01_TECH PACK",
+    "02_3D ASSET",
+    "02_3D ASSET/TEX",
+    "03_RENDER/MAIN",
+    "03_RENDER/MAIN/PSD",
+    "03_RENDER/MULTI-ANGLE"
+  ],
+  "templates": {
+    "Default": [
+      "01_TECH PACK/ARTWORK",
+      "01_TECH PACK/TECHNICAL DRAWING",
+      "01_TECH PACK/VISUAL REFERENCE",
+      "02_3D ASSET/TEX",
+      "03_RENDER/MAIN/PSD",
+      "03_RENDER/MULTI-ANGLE"
+    ]
+  },
+  "current_template": "Default",
+  "appearance_mode": "dark"
+}
